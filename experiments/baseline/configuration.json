@@ -1,0 +1,16 @@
+{
+  "experiment_id": "EXP-0001",
+  "name": "Baseline MedVisionCNN",
+  "architecture": "2-Stage CNN (Conv2D -> BatchNorm -> ReLU -> MaxPool)",
+  "parameters": 136162,
+  "input_shape": [
+    1,
+    32,
+    32
+  ],
+  "num_classes": 2,
+  "learning_rate": 0.001,
+  "optimizer": "AdamW",
+  "batch_size": 64,
+  "epochs": 3
+}

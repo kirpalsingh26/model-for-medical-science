@@ -1,0 +1,23 @@
+{
+  "version": "v1.0",
+  "created_at": "2026-08-26T11:15:00Z",
+  "mri_dataset": {
+    "total_images": 8710,
+    "positive_images": 6072,
+    "negative_images": 2638,
+    "resolution": [
+      32,
+      32
+    ],
+    "channels": 1
+  },
+  "stroke_dataset": {
+    "total_records": 5110,
+    "features": 12,
+    "missing_bmi_records": 201,
+    "target_distribution": {
+      "stroke_0": 4861,
+      "stroke_1": 249
+    }
+  }
+}

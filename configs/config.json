@@ -1,0 +1,44 @@
+{
+  "project_name": "Unified Medical AI Master System",
+  "version": "1.0.0",
+  "random_seed": 42,
+  "paths": {
+    "data_dir": "data",
+    "mri_dir": "data/MR",
+    "stroke_csv": "data/healthcare-dataset-stroke-data.csv",
+    "heart_csv": "data/heart_failure_clinical_records_dataset.csv",
+    "output_dir": "outputs",
+    "figures_dir": "outputs/figures",
+    "metrics_dir": "outputs/metrics",
+    "model_dir": "models",
+    "final_model_dir": "models/final",
+    "checkpoint_dir": "models/checkpoints"
+  },
+  "data_split": {
+    "test_size": 0.15,
+    "val_size": 0.15,
+    "stratify": true
+  },
+  "imaging_model": {
+    "image_size": [32, 32],
+    "in_channels": 1,
+    "num_classes": 2,
+    "batch_size": 64,
+    "epochs": 10,
+    "learning_rate": 0.001,
+    "weight_decay": 1e-4
+  },
+  "tabular_model": {
+    "imputation_strategy": "median",
+    "scaling": "standard",
+    "handle_imbalance": true,
+    "resampling_method": "smote_or_class_weight",
+    "n_estimators": 100,
+    "max_depth": 10
+  },
+  "threshold_tuning": {
+    "start": 0.1,
+    "stop": 0.9,
+    "step": 0.1
+  }
+}

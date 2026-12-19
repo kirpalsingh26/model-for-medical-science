@@ -1,0 +1,32 @@
+{
+  "updated_at": "2026-08-26T11:16:00Z",
+  "models": [
+    {
+      "model_id": "medical-ai-v1",
+      "name": "Baseline MedVisionCNN",
+      "status": "deprecated",
+      "parameters": 136162,
+      "roc_auc": 0.9881665169810065,
+      "sensitivity": 0.9659714599341384,
+      "path": "models/final/brain_mri_model_baseline.pt"
+    },
+    {
+      "model_id": "medical-ai-v2",
+      "name": "MedResNet + SE Attention",
+      "status": "candidate",
+      "parameters": 305522,
+      "roc_auc": 0.9898712703323022,
+      "sensitivity": 0.9615806805708014,
+      "path": "models/final/brain_mri_model.pt"
+    },
+    {
+      "model_id": "medical-ai-v3",
+      "name": "MedVisionTransformer Hybrid",
+      "status": "experimental",
+      "parameters": 340098,
+      "roc_auc": 0.9868415216933328,
+      "sensitivity": 0.9593852908891328,
+      "path": "models/final/brain_mri_vit.pt"
+    }
+  ]
+}
